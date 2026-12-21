@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+docs/*
+!docs/.gitkeep
+.agents/
+.claude/
+.DS_Store
+
